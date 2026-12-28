@@ -19,7 +19,7 @@ The interface, links and syntax highlighting are grey. These turn red:
 
 The theme is not in the Obsidian theme directory yet, so install it by hand:
 
-1. Download [`manifest.json`](https://github.com/Erni0k/LeastPrivilage/raw/main/manifest.json) and [`theme.css`](https://github.com/Erni0k/LeastPrivilage/raw/main/theme.css).
+1. Download [`manifest.json`](https://github.com/Erni0k/LeastPrivilege/raw/main/manifest.json) and [`theme.css`](https://github.com/Erni0k/LeastPrivilege/raw/main/theme.css).
 2. Put both in `<vault>/.obsidian/themes/Least Privilege/`.
 3. Pick **Least Privilege** in Settings → Appearance.
 
